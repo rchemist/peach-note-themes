@@ -1,0 +1,67 @@
+{
+  "peachTheme": 1,
+  "id": "io.rchemist.flower-letter",
+  "version": 1,
+  "name": {
+    "ko": "꽃 편지지",
+    "en": "Flower Letter"
+  },
+  "author": "RCHEMIST",
+  "licence": "CC BY 4.0",
+  "light": {
+    "paper": "#fffcf5",
+    "ink": "#453a2e",
+    "accent": "#9c3f52",
+    "list": "#faf4e6",
+    "side": "#f3ead9",
+    "grouped": "#f3ead9",
+    "edge": "#c9b48e",
+    "mark": "#f0cdd2",
+    "line": "#e0d2b8"
+  },
+  "dark": {
+    "paper": "#2b2620",
+    "ink": "#f1e7d6",
+    "accent": "#eba3b0",
+    "list": "#26211b",
+    "side": "#211d18",
+    "grouped": "#211d18",
+    "edge": "#7d6d52",
+    "mark": "#6d3f48",
+    "line": "#4b4236"
+  },
+  "corner": 0.35,
+  "fonts": {
+    "text": "Hi Melody",
+    "title": "Diphylleia",
+    "app": true,
+    "megabytes": 14
+  },
+  "shape": {
+    "buttons": "plain",
+    "cards": "outline",
+    "line": "solid",
+    "check": "flower",
+    "title": "none",
+    "border": 1
+  },
+  "background": {
+    "image": "paper.webp",
+    "tile": 360
+  },
+  "pictures": {
+    "list": {
+      "image": "list.webp",
+      "dark": "list-dark.webp",
+      "tile": 320
+    },
+    "corner": {
+      "image": "corner.webp",
+      "dark": "corner-dark.webp"
+    },
+    "empty": {
+      "image": "empty.webp",
+      "dark": "empty-dark.webp"
+    }
+  }
+}

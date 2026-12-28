@@ -1,0 +1,21 @@
+{
+  "peachTheme": 1,
+  "id": "io.rchemist.terminal",
+  "version": 1,
+  "name": {
+    "ko": "터미널",
+    "en": "Terminal"
+  },
+  "author": "RCHEMIST",
+  "licence": "CC BY 4.0",
+  "corner": 0,
+  "dark": {
+    "paper": "#0b120d",
+    "ink": "#7ef29a",
+    "accent": "#ffd166",
+    "side": "#101a13",
+    "grouped": "#050a06",
+    "soft": "#57b36d",
+    "line": "#1f3a27"
+  }
+}

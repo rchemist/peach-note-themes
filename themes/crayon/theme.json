@@ -1,0 +1,68 @@
+{
+  "peachTheme": 1,
+  "id": "io.rchemist.crayon",
+  "version": 1,
+  "name": {
+    "ko": "크레용",
+    "en": "Crayon"
+  },
+  "author": "RCHEMIST",
+  "licence": "CC BY 4.0",
+  "light": {
+    "paper": "#fffdf4",
+    "ink": "#38323f",
+    "accent": "#bd2d1d",
+    "list": "#fff7dc",
+    "side": "#fff0b8",
+    "grouped": "#ffe48f",
+    "edge": "#3a3540",
+    "mark": "#ffbf45",
+    "line": "#c9b98a"
+  },
+  "dark": {
+    "paper": "#262a44",
+    "ink": "#f7f1df",
+    "accent": "#ffb04d",
+    "chosen": "#434b7e",
+    "list": "#20243b",
+    "side": "#20243b",
+    "grouped": "#1b1f35",
+    "edge": "#f7f1df",
+    "mark": "#7a5f12",
+    "line": "#5d6286"
+  },
+  "corner": 1,
+  "fonts": {
+    "text": "Single Day",
+    "title": "Jua",
+    "app": true,
+    "megabytes": 3
+  },
+  "shape": {
+    "buttons": "sketch",
+    "cards": "sketch",
+    "line": "wavy",
+    "check": "star",
+    "title": "marker",
+    "border": 2
+  },
+  "background": {
+    "image": "paper.webp",
+    "tile": 360
+  },
+  "pictures": {
+    "list": {
+      "image": "list.webp",
+      "dark": "list-dark.webp",
+      "tile": 300
+    },
+    "corner": {
+      "image": "corner.webp",
+      "dark": "corner-dark.webp"
+    },
+    "empty": {
+      "image": "empty.webp",
+      "dark": "empty-dark.webp"
+    }
+  }
+}

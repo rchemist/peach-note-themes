@@ -1,0 +1,28 @@
+{
+  "peachTheme": 1,
+  "id": "io.rchemist.wongoji",
+  "version": 1,
+  "name": {
+    "ko": "원고지",
+    "en": "Manuscript"
+  },
+  "author": "RCHEMIST",
+  "licence": "CC BY 4.0",
+  "corner": 0.25,
+  "light": {
+    "paper": "#fbf7ea",
+    "ink": "#26211c",
+    "accent": "#a5281c",
+    "side": "#efe7d2",
+    "grouped": "#efe7d2"
+  },
+  "dark": {
+    "paper": "#1f1c17",
+    "ink": "#ece4d3",
+    "accent": "#ff8b78"
+  },
+  "background": {
+    "image": "squares.png",
+    "tile": 28
+  }
+}

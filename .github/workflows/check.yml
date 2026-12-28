@@ -1,0 +1,62 @@
+name: check
+
+# Anyone can send a pull request, so nothing here can be of use to one that means harm:
+# `pull_request` and never `pull_request_target`, a token that only reads, no secrets, GitHub's
+# own machines. The scripts that run are those of the main branch; only themes/ is taken from
+# the pull request, so it cannot bring its own check along.
+on:
+  # ci-lint: allow C9 — a check that must pass may not be left out: the pull request would wait for ever
+  pull_request:
+    types: [opened, synchronize, reopened, ready_for_review]
+  push:
+    branches: [main]
+    paths-ignore: ['*.md']
+
+permissions:
+  contents: read
+
+concurrency:
+  group: check-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  themes:
+    # ci-lint: allow C11 — public repo cannot use private ci-gate
+    if: github.event_name == 'push' || github.event.pull_request.draft == false
+    # ci-lint: allow C5 — strangers' pull requests must never run on our own machines
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: The scripts of the main branch
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.event_name == 'pull_request' && github.base_ref || github.sha }}
+          path: trusted
+          persist-credentials: false
+      - name: The themes sent
+        if: github.event_name == 'pull_request'
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          path: sent
+          persist-credentials: false
+      - name: Check the themes
+        shell: bash
+        run: |
+          if [ -d sent ]; then
+            if [ -L sent/themes ] || [ ! -d sent/themes ]; then echo "themes/ must be a folder"; exit 1; fi
+            for path in trusted/* trusted/.[!.]*; do
+              f=${path#trusted/}
+              case "$f" in .git|themes) continue ;; esac
+              diff -rq "trusted/$f" "sent/$f" > /dev/null 2>&1 || echo "::warning::$f differs from the main branch; it was not used in this check"
+            done
+            rm -rf trusted/themes
+            cp -R sent/themes trusted/themes
+          fi
+          # What a theme says of itself is printed: none of it may be taken for a command.
+          stop=$(openssl rand -hex 16)
+          echo "::stop-commands::$stop"
+          rc=0
+          node trusted/check.mjs || rc=$?
+          echo "::$stop::"
+          if [ "$rc" = 0 ]; then echo "Every theme is good." >> "$GITHUB_STEP_SUMMARY"; else echo "Something has to change (rc $rc): see the log of \"Check the themes\"." >> "$GITHUB_STEP_SUMMARY"; fi
+          exit "$rc"

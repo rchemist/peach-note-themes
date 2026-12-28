@@ -1,0 +1,68 @@
+{
+  "peachTheme": 1,
+  "id": "io.rchemist.dino-forest",
+  "version": 1,
+  "name": {
+    "ko": "공룡 숲",
+    "en": "Dino Forest"
+  },
+  "author": "RCHEMIST",
+  "licence": "CC BY 4.0",
+  "light": {
+    "paper": "#fbfff2",
+    "ink": "#26331f",
+    "accent": "#a83e1c",
+    "list": "#eef7df",
+    "side": "#d4e8b8",
+    "grouped": "#d4e8b8",
+    "edge": "#2f3b2a",
+    "mark": "#c4e58a",
+    "line": "#b9cf9c"
+  },
+  "dark": {
+    "paper": "#1d2c21",
+    "ink": "#eef6df",
+    "accent": "#ffb36b",
+    "chosen": "#38553a",
+    "list": "#1a271d",
+    "side": "#152117",
+    "grouped": "#152117",
+    "edge": "#a9c78f",
+    "mark": "#4c6b2c",
+    "line": "#41583f"
+  },
+  "corner": 1.2,
+  "fonts": {
+    "text": "Poor Story",
+    "title": "Do Hyeon",
+    "app": true,
+    "megabytes": 5
+  },
+  "shape": {
+    "buttons": "sticker",
+    "cards": "sticker",
+    "line": "dashed",
+    "check": "paw",
+    "title": "marker",
+    "border": 2.5
+  },
+  "background": {
+    "image": "paper.webp",
+    "tile": 300
+  },
+  "pictures": {
+    "list": {
+      "image": "list.webp",
+      "dark": "list-dark.webp",
+      "tile": 300
+    },
+    "corner": {
+      "image": "corner.webp",
+      "dark": "corner-dark.webp"
+    },
+    "empty": {
+      "image": "empty.webp",
+      "dark": "empty-dark.webp"
+    }
+  }
+}

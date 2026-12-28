@@ -1,0 +1,67 @@
+{
+  "peachTheme": 1,
+  "id": "io.rchemist.diary",
+  "version": 1,
+  "name": {
+    "ko": "다꾸",
+    "en": "Diary Deco"
+  },
+  "author": "RCHEMIST",
+  "licence": "CC BY 4.0",
+  "light": {
+    "paper": "#fffefb",
+    "ink": "#3d3350",
+    "accent": "#7a45b8",
+    "list": "#f7f3fd",
+    "side": "#efe9fb",
+    "grouped": "#efe9fb",
+    "edge": "#b7a9da",
+    "mark": "#ffe27a",
+    "line": "#d5cbe8"
+  },
+  "dark": {
+    "paper": "#2d2840",
+    "ink": "#f1ecfb",
+    "accent": "#cfb0ff",
+    "list": "#272239",
+    "side": "#221e30",
+    "grouped": "#221e30",
+    "edge": "#7d6fa8",
+    "mark": "#7a6320",
+    "line": "#4c4563"
+  },
+  "corner": 0.6,
+  "fonts": {
+    "text": "Gamja Flower",
+    "title": "Yeon Sung",
+    "app": true,
+    "megabytes": 15
+  },
+  "shape": {
+    "buttons": "tape",
+    "cards": "flat",
+    "line": "dotted",
+    "check": "heart",
+    "title": "marker",
+    "border": 1.5
+  },
+  "background": {
+    "image": "paper.webp",
+    "tile": 20
+  },
+  "pictures": {
+    "list": {
+      "image": "list.webp",
+      "dark": "list-dark.webp",
+      "tile": 320
+    },
+    "corner": {
+      "image": "corner.webp",
+      "dark": "corner-dark.webp"
+    },
+    "empty": {
+      "image": "empty.webp",
+      "dark": "empty-dark.webp"
+    }
+  }
+}

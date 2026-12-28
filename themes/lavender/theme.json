@@ -1,0 +1,26 @@
+{
+  "peachTheme": 1,
+  "id": "io.rchemist.lavender",
+  "version": 1,
+  "name": {
+    "ko": "라벤더",
+    "en": "Lavender"
+  },
+  "author": "RCHEMIST",
+  "licence": "CC BY 4.0",
+  "corner": 1.5,
+  "light": {
+    "paper": "#f9f7ff",
+    "ink": "#2a2342",
+    "accent": "#6b46c1",
+    "side": "#ece6fb",
+    "grouped": "#eae4f9"
+  },
+  "dark": {
+    "paper": "#1d1a2b",
+    "ink": "#e8e3f8",
+    "accent": "#b79dff",
+    "side": "#262238",
+    "grouped": "#12101c"
+  }
+}

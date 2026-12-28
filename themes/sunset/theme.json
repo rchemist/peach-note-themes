@@ -1,0 +1,26 @@
+{
+  "peachTheme": 1,
+  "id": "io.rchemist.sunset",
+  "version": 1,
+  "name": {
+    "ko": "노을",
+    "en": "Sunset"
+  },
+  "author": "RCHEMIST",
+  "licence": "CC BY 4.0",
+  "corner": 1.25,
+  "light": {
+    "paper": "#fff5ec",
+    "ink": "#3b2024",
+    "accent": "#b83d12",
+    "side": "#fbe3d3",
+    "grouped": "#f9e2d0"
+  },
+  "dark": {
+    "paper": "#2a1a2e",
+    "ink": "#f8e3d6",
+    "accent": "#ff9b63",
+    "side": "#38213a",
+    "grouped": "#1a0f1e"
+  }
+}

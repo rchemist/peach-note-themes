@@ -1,0 +1,67 @@
+{
+  "peachTheme": 1,
+  "id": "io.rchemist.strawberry-milk",
+  "version": 1,
+  "name": {
+    "ko": "딸기우유",
+    "en": "Strawberry Milk"
+  },
+  "author": "RCHEMIST",
+  "licence": "CC BY 4.0",
+  "light": {
+    "paper": "#fffafb",
+    "ink": "#4a2630",
+    "accent": "#c22c51",
+    "list": "#fff3f6",
+    "side": "#ffe6ec",
+    "grouped": "#ffe6ec",
+    "edge": "#ef8aa2",
+    "mark": "#f58aa3",
+    "line": "#f3bccb"
+  },
+  "dark": {
+    "paper": "#2e1b23",
+    "ink": "#ffe9ee",
+    "accent": "#ff9fb6",
+    "list": "#28171e",
+    "side": "#28171e",
+    "grouped": "#24151c",
+    "edge": "#a8566d",
+    "mark": "#d1627e",
+    "line": "#6b3a49"
+  },
+  "corner": 1.5,
+  "fonts": {
+    "text": "Gowun Dodum",
+    "title": "Bagel Fat One",
+    "app": true,
+    "megabytes": 9
+  },
+  "shape": {
+    "buttons": "pebble",
+    "cards": "paper",
+    "line": "dotted",
+    "check": "heart",
+    "title": "wavy",
+    "border": 1
+  },
+  "background": {
+    "image": "paper.webp",
+    "tile": 240
+  },
+  "pictures": {
+    "list": {
+      "image": "list.webp",
+      "dark": "list-dark.webp",
+      "tile": 48
+    },
+    "corner": {
+      "image": "corner.webp",
+      "dark": "corner-dark.webp"
+    },
+    "empty": {
+      "image": "empty.webp",
+      "dark": "empty-dark.webp"
+    }
+  }
+}
