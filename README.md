@@ -12,6 +12,8 @@
 | **우주 탐험** | **꽃 편지지** | **다꾸** |
 | ![우주 탐험](themes/space/preview.webp) | ![꽃 편지지](themes/flower-letter/preview.webp) | ![다꾸](themes/diary/preview.webp) |
 
+글꼴은 그대로 두는 단순한 테마도 있습니다: 라벤더, 노을, 터미널, 그리고 원고지 무늬를 까는 원고지.
+
 ## 테마 쓰기
 
 앱의 **설정 › 모양 › 테마**를 열면 목록이 나옵니다. **받기**를 누르면 앱 모양이 바로 바뀝니다. 이곳에서 파일을 내려받을 필요는 없습니다.
@@ -39,6 +41,8 @@
 The themes that can be downloaded in the notes app [Peach Note](https://rchemist.io/peach-note/en). Anyone can make one and send it.
 
 > Peach Note is not in the stores yet. This line goes when it is.
+
+The pictures above show Crayon, Strawberry Milk, Dino Forest, Space Trip, Flower Letter and Diary Deco. Lavender, Sunset, Terminal and Manuscript are simpler and keep the app's own font.
 
 ## Use a theme
 
